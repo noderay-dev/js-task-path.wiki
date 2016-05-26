@@ -278,3 +278,4 @@ Whether use path.normalize(...) on passed globs.
 #### DEFAULTS.nameTokenPattern : <code>RegExp</code>
 **Kind**: static property of <code>[DEFAULTS](#js/task/Paths.DEFAULTS)</code>  
 **Default**: <code>\s*(&lt;[\s\-\\\/\.\*\w]+&gt;)\s* /i</code>  
+
